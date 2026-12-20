@@ -273,6 +273,54 @@
 #' @family default classcodes
 "rxriskv"
 
+#' Updated Rx-Risk classcodes based on ATC codes
+#'
+#' Candidate ATC codes for the 52 conditions in Widagdo et al. (2025).
+#' This is an ATC-only approximation, not the complete published algorithm.
+#' The `restrictions` column is informational and is not applied by
+#' [classify()]. Results require additional patient- and prescription-level
+#' processing before they can be used as the published Rx-Risk index.
+#'
+#' In particular, allergies require RPBS prescriptions excluding injections;
+#' BPH applies only to men; and gabapentin for pain requires RPBS. Hepatitis B
+#' requires authority codes 6980, 6992, 6983, 6984 or 10362 for entecavir
+#' and tenofovir, and lamivudine must be a 100 mg tablet. For HIV, J05AF
+#' requires authority codes 6998 or 6982 and excludes lamivudine 100 mg,
+#' adefovir and entecavir. Tadalafil for pulmonary hypertension excludes the
+#' RPBS list.
+#'
+#' For congestive heart failure, candidate codes include both individual
+#' medicines and medicines used in combinations. The combinations cannot be
+#' evaluated from individual ATC codes alone: the table describes C03CA plus
+#' C07AB, C07AG, C09A or C09C, while its footnote specifies a loop diuretic
+#' from C03CA01-C03CC01 together with C09AA01-C09AX99 or
+#' C09CA01-C09CX99. Resolve this discrepancy and apply the appropriate
+#' patient-level rule before using the results. Hypertension also requires
+#' excluding medicines identified as heart failure or angina, applying the
+#' relevant diuretic/renin-angiotensin combination rule, and excluding PBS
+#' item codes 8732N, 8733P, 8734Q and 8735R for C07.
+#'
+#' Mortality weights are not included. An unweighted count from [index()]
+#' should only be calculated after applying the additional restrictions.
+#' ATC codes and prescribing practices may vary by country and over time.
+#'
+#' @format A classcodes data frame with 52 rows and 3 variables:
+#' \describe{
+#'   \item{group}{Medical condition.}
+#'   \item{atc}{Regular expression for candidate ATC codes.}
+#'   \item{restrictions}{Additional restrictions that must be applied
+#'     separately; `NA` indicates no additional restriction.}
+#' }
+#' @references
+#' Widagdo I, Kerr M, Ellett LK, Schlegel C, Sadeqzadeh E, Wang A, et al.
+#' Validity of the Updated Rx-Risk Index as a Disease Identification and
+#' Risk-Adjustment Tool for Use in Observational Health Studies.
+#' Clin Interv Aging. 2025;20:309-323. \doi{10.2147/CIA.S494145}.
+#'
+#' @seealso rxriskv
+#' @family default classcodes
+"rxrisk2025"
+
 
 
 ################################################################################
