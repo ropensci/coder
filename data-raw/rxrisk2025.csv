@@ -1,0 +1,53 @@
+group,regex_atc,restrictions
+Alcohol dependency,N07BB,
+Allergies,R06,"Exclude injections; RPBS only."
+Anticoagulants,B01A[^CD],
+Antiepileptics,N03A([^X]|X([02-9][0-9]|1[0-57-9])),
+Antiplatelets,B01AC(0[0-8]|1[02-9]|2[0-68-9]|[3-9][0-9]),
+Antipsychotics,N05A([^BN]|B(0[0-35-9]|[1-9][0-9])|N(0[02-9]|[1-9][0-9])),
+Anxiety/Sedative,N05[BC],
+Arrhythmia,C01AA05|C01B|C07AA07,
+Benign prostatic hyperplasia (BPH),G04C,Men only.
+Bipolar disorder,N05AN01,
+Chronic airways disease,R03,
+Congestive heart failure,C01EB17|C03DA01|C03DA04|C07AB02|C07AB07|C07AB12|C07AG02|C09DX04|C03C[ABC]|C07AB|C07AG|C09A|C09C,Combination of loop diuretic and other medicines requires patient-level review; see documentation.
+Constipation,A06,
+Cystic fibrosis,R07AX02|R07AX30|R07AX31|R05CB13,
+Dementia,N06D,
+Depression,N06A([^X]|X([0][0-9]|1[013-9]|[2-9][0-9])),
+Glaucoma,S01E,
+Gastroesophageal reflux disease (GORD),A02B,
+Gout,M04,
+Diabetes,A10,
+Hepatitis B,J05AF08|J05AF10|J05AF07|J05AF05,Authority codes and lamivudine dosage apply; see documentation.
+Hepatitis C,J05AP,
+Human immunodeficiency virus (HIV),J05AE|J05AR|J05AF|J05AG|J05AX07|J05AX09|J05AJ,J05AF requires authority codes and exclusions; see documentation.
+Hypothyroidism,H03AA,
+Hyperthyroidism,H03B,
+Ischaemic heart disease (IHD): angina,C01DA(0[2-9]|1[0-4])|C01DX16|C08EX02,
+Liver disease,A07AA11|A05AA02,
+Hyperlipidaemia,C10,
+Hypertension,C02([^K]|K[^X])|C03|C07|C08|C09,Exclude medicines for heart failure or angina; additional combination and PBS item restrictions apply; see documentation.
+Hyperkalaemia,V03AE01,
+Incontinence,G04BD|A03AB05,
+Inflammation/pain,M01A,
+Inflammatory - glucocorticoids,H02AB,
+Inflammatory autoimmune diseases,A07EC0[1-4]|A07EA0[126]|L04AA33|L04AC1[678]|L04AC05|L04AC10|L04AC13|L04AB0[12456]|L04AX03|L04AA07|L04AA13|L04AA24|L04AA29|L04AA37|M01C|P01BA02,
+Macular degeneration,S01LA,
+Malignancies,L01,
+Migraine,N02C,
+Multiple sclerosis,L03AB07|L03AB08|L03AB13|L03AX13|L04AA23|L04AA27|L04AA31|L04AA34|L04AA36|L04AA40|L04AA42|L04AX07,
+Myasthenia gravis,N07AA02,
+Opioid dependence,N07BC,
+Osteoporosis/Paget's,M05B|G03XC01|H05AA02,
+Pain - Opioid,N02A,
+Pain - Gabapentinoid,N03AX16|N03AX12,Gabapentin is RPBS only.
+Pain - Paracetamol,N02BE01,
+Pancreatic insufficiency,A09AA02,
+Parkinsons/Restless leg syndrome (RLS),N04,
+Psoriasis,D05,
+Pulmonary hypertension,C02KX|G04BE03|G04BE08|B01AC09|B01AC11|B01AC27,Tadalafil excludes RPBS list.
+Renal disease,B03XA0[1-3]|V03AE02|V03AE03|V03AE05,
+Smoking cessation,N07BA0[1-3]|N06AX12,
+Transplant,L04AD|L04AA06|L04AA10|L04AA18,
+Tuberculosis (TB),J04AC|J04AM,

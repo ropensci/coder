@@ -13,6 +13,10 @@ ccs <-
   )
 attach(ccs$classcode) # Must be able to refer to each object by name in use_data
 
+rxrisk2025 <- as.classcodes(
+  read.csv("data-raw/rxrisk2025.csv", na.strings = "", check.names = FALSE)
+)
+
 
 
 # hip_ae ---------------------------------------------------
@@ -48,6 +52,7 @@ usethis::use_data(
   knee_ae,
   cps,
   rxriskv,
+  rxrisk2025,
   overwrite = TRUE
 )
 
